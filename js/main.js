@@ -40,7 +40,7 @@ const CONFIG = {
       short: "Tu sistema POS inteligente para el día a día.",
       desc: "IronTill es un sistema POS punto de venta para control interno, puedes: cobrar, dar vueltos, inventariar, llevar un flujo de caja. Su interfaz minimalista te permite usarla intuitivamente, tanto como cajreo como administrador. Ideal para quienes buscan una herramienta rápida, potente, sin complicaciones y totalmente gratuita.",
       image: "assets/img/irontill.png",
-      download: "https://github.com/winsdevai/IronTillPOS/releases/download/untagged-9828dbed61ca782701e5/IronTill_ve.rar",
+      download: "https://github.com/winsdevai/IronTillPOS/releases/download/Iron/IronTillPOS.rar",
       useWeb:   "https://winsdevai.github.io/IronTillPOS/",
       terms:  `ACUERDO DE LICENCIA - IronTill (EULA)
 
